@@ -1,0 +1,32 @@
+# ============================================================
+# Python version
+# Recommended: Python 3.11.9
+# ============================================================
+
+# Core
+pandas>=2.0,<3.0
+numpy>=1.24,<2.0
+
+# Visualization
+matplotlib>=3.7,<4.0
+seaborn>=0.12,<1.0
+
+# Statistics
+scipy>=1.10,<2.0
+
+# Modelling
+scikit-learn>=1.3,<2.0
+xgboost>=2.0,<3.0
+lightgbm>=4.0,<5.0
+
+# Credit risk / feature engineering
+optbinning>=0.19,<1.0
+
+# Interpretability
+shap>=0.44,<1.0
+
+# Notebook kernel for VS Code
+ipykernel>=6.0,<7.0
+
+# Excel / data export
+openpyxl>=3.1,<4.0
